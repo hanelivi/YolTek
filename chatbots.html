@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Chatbots Inteligentes | Yoltek</title>
+
+  <!-- FAVICON / ÍCONO DE PESTAÑA DEL NAVEGADOR -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/yoltek-symbol-transparent.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/yoltek-symbol-transparent.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/yoltek-symbol-transparent.png" />
+
+  <!-- Fuentes e Íconos de Google -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Geist:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS vía CDN + Configuración del Tema Yoltek -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Hoja de Estilos Unificada -->
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary/30 selection:text-primary">
+
+  <!-- Navegación Superior (TopNavBar) -->
+  <header class="relative">
+    <nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 sm:px-8 md:px-margin-desktop py-4 max-w-container-max mx-auto bg-surface/80 backdrop-blur-md border-b border-outline-variant/10">
+      
+      <!-- Logo y Brand -->
+      <a href="index" class="flex items-center gap-3">
+        <img 
+          alt="Yoltek Isotipo" 
+          class="h-8 sm:h-9 w-auto object-contain" 
+          src="assets/yoltek-symbol-transparent.png"
+        />
+        <span class="font-headline-md text-lg sm:text-xl font-bold text-primary dark:text-primary-fixed tracking-tight font-['Geist']">Yoltek</span>
+      </a>
+
+      <!-- Menú Desktop -->
+      <div class="hidden md:flex gap-8 items-center">
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="index">Inicio</a>
+        <a class="font-body-md text-body-md text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1" href="index#services">Servicios</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="index#about">Nosotros</a>
+        <a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="index#success-cases">Clientes</a>
+      </div>
+
+      <!-- Botón Menú Móvil -->
+      <button 
+        id="mobile-menu-btn" 
+        class="md:hidden text-on-surface hover:text-primary p-2 focus:outline-none"
+        aria-label="Abrir menú"
+      >
+        <span class="material-symbols-outlined text-3xl">menu</span>
+      </button>
+    </nav>
+
+    <!-- Desplegable Menú Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden fixed top-[65px] left-0 w-full z-40 bg-surface/95 border-b border-white/10 px-6 py-6 space-y-4 backdrop-blur-2xl">
+      <a class="block text-on-surface hover:text-primary transition-colors text-lg font-medium" href="index">Inicio</a>
+      <a class="block text-primary font-semibold text-lg" href="index#services">Servicios</a>
+      <a class="block text-on-surface hover:text-primary transition-colors text-lg font-medium" href="index#about">Nosotros</a>
+      <a class="block text-on-surface hover:text-primary transition-colors text-lg font-medium" href="index#success-cases">Clientes</a>
+    </div>
+  </header>
+
+  <main class="pt-20 sm:pt-24">
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[70vh] flex items-center justify-center overflow-hidden px-4 sm:px-8 md:px-margin-desktop py-16 sm:py-20">
+      <div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+        <div class="absolute top-1/4 left-1/4 w-72 sm:w-96 h-72 sm:h-96 bg-primary rounded-full blur-[100px] sm:blur-[128px]"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-48 sm:w-64 h-48 sm:h-64 bg-secondary rounded-full blur-[100px] sm:blur-[128px]"></div>
+      </div>
+
+      <div class="relative z-10 text-center max-w-4xl mx-auto">
+        <span class="inline-block font-label-md text-xs sm:text-label-md text-primary mb-6 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20">
+          Soporte Inteligente 24/7
+        </span>
+        <h1 class="font-headline-xl text-3xl sm:text-4xl md:text-[56px] lg:text-[64px] leading-tight mb-6 font-bold font-['Geist']">
+          Transforma tu Operación con <span class="gradient-text">Automatización de Próxima Generación</span>
+        </h1>
+        <p class="font-body-lg text-sm sm:text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+          Hazlo digital, hazlo simple. Implementamos ecosistemas de intenciones que entienden, resuelven y aprenden de cada interacción con tus clientes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Características Section -->
+    <section class="py-16 sm:py-24 px-4 sm:px-8 md:px-margin-desktop max-w-container-max mx-auto">
+      <div class="text-center mb-12 sm:mb-16">
+        <h2 class="font-headline-lg text-2xl sm:text-headline-lg mb-4 font-semibold">Beneficios que Impulsan tu Crecimiento</h2>
+        <div class="h-1 w-24 bg-primary mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-gutter">
+        
+        <div class="glass-card p-6 sm:p-stack-lg rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+          <span class="material-symbols-outlined text-primary text-4xl mb-4 block">schedule</span>
+          <h3 class="font-headline-md text-xl sm:text-headline-md mb-2 font-semibold">Disponibilidad 24/7</h3>
+          <p class="text-on-surface-variant text-sm sm:text-body-sm leading-relaxed">Tu empresa nunca duerme. Responde al instante en cualquier zona horaria sin interrupciones.</p>
+        </div>
+
+        <div class="glass-card p-6 sm:p-stack-lg rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+          <span class="material-symbols-outlined text-primary text-4xl mb-4 block">trending_down</span>
+          <h3 class="font-headline-md text-xl sm:text-headline-md mb-2 font-semibold">Reducción de Costos</h3>
+          <p class="text-on-surface-variant text-sm sm:text-body-sm leading-relaxed">Optimiza recursos operativos automatizando hasta el 80% de las consultas repetitivas.</p>
+        </div>
+
+        <div class="glass-card p-6 sm:p-stack-lg rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+          <span class="material-symbols-outlined text-primary text-4xl mb-4 block">psychology</span>
+          <h3 class="font-headline-md text-xl sm:text-headline-md mb-2 font-semibold">Personalización de Intenciones</h3>
+          <p class="text-on-surface-variant text-sm sm:text-body-sm leading-relaxed">Modelos de intenciones entrenados con el tono de tu marca para ofrecer experiencias humanas y empáticas.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Casos de Uso Section -->
+    <section class="py-16 sm:py-24 bg-surface-container-low px-4 sm:px-8 md:px-margin-desktop overflow-hidden">
+      <div class="max-w-container-max mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        
+        <div>
+          <h2 class="font-headline-lg text-2xl sm:text-headline-lg mb-8 font-semibold">Casos de Uso Estratégicos</h2>
+          <div class="space-y-6 sm:space-y-8">
+            
+            <div class="flex gap-4">
+              <div class="bg-primary/20 p-2.5 rounded-xl h-fit shrink-0">
+                <span class="material-symbols-outlined text-primary text-2xl">support_agent</span>
+              </div>
+              <div>
+                <h3 class="font-headline-md text-lg sm:text-headline-md text-primary mb-1 font-semibold">Atención al Cliente</h3>
+                <p class="text-on-surface-variant text-sm sm:text-base leading-relaxed">Resolución inmediata de dudas técnicas, estados de pedido y soporte de primer nivel.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="bg-primary/20 p-2.5 rounded-xl h-fit shrink-0">
+                <span class="material-symbols-outlined text-primary text-2xl">shopping_cart</span>
+              </div>
+              <div>
+                <h3 class="font-headline-md text-lg sm:text-headline-md text-primary mb-1 font-semibold">Ventas Automáticas</h3>
+                <p class="text-on-surface-variant text-sm sm:text-base leading-relaxed">Guía a tus clientes por el funnel de ventas y procesa transacciones de forma segura.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="bg-primary/20 p-2.5 rounded-xl h-fit shrink-0">
+                <span class="material-symbols-outlined text-primary text-2xl">person_search</span>
+              </div>
+              <div>
+                <h3 class="font-headline-md text-lg sm:text-headline-md text-primary mb-1 font-semibold">Calificación de Leads</h3>
+                <p class="text-on-surface-variant text-sm sm:text-base leading-relaxed">Filtra prospectos automáticamente y agenda citas solo con los clientes más calificados.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full opacity-20 pointer-events-none"></div>
+          <img 
+            class="rounded-2xl border border-outline-variant/20 shadow-2xl relative z-10 w-full h-auto object-cover" 
+            alt="Yoltek IA Chatbot" 
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-NdbZ9Klxq784Jh8ieI3TmB_u3HEQxbOYw0hzCRdpO5V8BPMsqPPQLnyzBVDobXv8-aBIxz_XCvZbINZY8lJxtHeQya24nSpeKz37u4YBOXX57ZSrLb2MZLmZ8aDiOcGL6aQq_1fjfvGyJaxQn_PCCHm0ITMU0GazCGRvVR-T7h_UiJS787BWxDFrcCCfJyYBKXsSL8UdvShcE86vnTrL1MnTlsEnOf6pKPBtw2Cx8RkXiJp9716Rnw"
+          />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Tecnología Section -->
+    <section class="py-16 sm:py-24 px-4 sm:px-8 md:px-margin-desktop max-w-container-max mx-auto text-center">
+      <h2 class="font-headline-lg text-2xl sm:text-headline-lg mb-12 font-semibold">Impulsado por el Estado del Arte</h2>
+      <div class="grid md:grid-cols-2 gap-6 lg:gap-gutter max-w-4xl mx-auto">
+        
+        <div class="p-6 sm:p-stack-lg border border-outline-variant/10 rounded-2xl bg-surface-container-highest text-left sm:text-center">
+          <div class="mb-4 inline-block p-3.5 rounded-2xl bg-primary/10 text-primary">
+            <span class="material-symbols-outlined text-4xl block">auto_awesome</span>
+          </div>
+          <h3 class="font-headline-md text-xl sm:text-headline-md mb-2 font-semibold">Intenciones Generativas</h3>
+          <p class="text-on-surface-variant text-sm sm:text-base leading-relaxed">Utilizamos modelos LLM avanzados para generar respuestas contextuales, fluidas y coherentes que van más allá de los flujos predecibles.</p>
+        </div>
+
+        <div class="p-6 sm:p-stack-lg border border-outline-variant/10 rounded-2xl bg-surface-container-highest text-left sm:text-center">
+          <div class="mb-4 inline-block p-3.5 rounded-2xl bg-primary/10 text-primary">
+            <span class="material-symbols-outlined text-4xl block">translate</span>
+          </div>
+          <h3 class="font-headline-md text-xl sm:text-headline-md mb-2 font-semibold">Procesamiento de Lenguaje (NLP)</h3>
+          <p class="text-on-surface-variant text-sm sm:text-base leading-relaxed">Capacidad multilingüe y detección de intenciones con una precisión del 98%, permitiendo conversaciones naturales y precisas.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Proceso de Implementación -->
+    <section class="py-16 sm:py-24 bg-surface px-4 sm:px-8 md:px-margin-desktop">
+      <div class="max-w-container-max mx-auto">
+        <div class="mb-12 sm:mb-16 text-center md:text-left">
+          <h2 class="font-headline-lg text-2xl sm:text-headline-lg mb-2 font-semibold">Nuestro Proceso</h2>
+          <p class="text-on-surface-variant text-sm sm:text-body-md">Del concepto al lanzamiento en cuatro pasos estratégicos.</p>
+        </div>
+
+        <div class="relative grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-gutter">
+          
+          <!-- Step 01 -->
+          <div class="group flex flex-col items-start cursor-pointer">
+            <div class="w-12 h-12 bg-surface-container-high border border-outline-variant/20 flex items-center justify-center mb-6 transition-all duration-300 group-hover:bg-primary-container group-hover:text-on-primary-container group-hover:scale-110 shadow-sm group-hover:shadow-[0_0_20px_rgba(14,165,233,0.4)] rounded-2xl z-10">
+              <span class="font-bold text-body-md">01</span>
+            </div>
+            <h3 class="font-headline-md text-lg sm:text-headline-md text-on-surface mb-2 font-semibold group-hover:text-primary transition-colors">Análisis Estratégico</h3>
+            <p class="text-on-surface-variant text-xs sm:text-sm leading-relaxed">Estudiamos tus procesos actuales, identificamos cuellos de botella y definimos KPIs.</p>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="group flex flex-col items-start cursor-pointer">
+            <div class="w-12 h-12 bg-surface-container-high border border-outline-variant/20 flex items-center justify-center mb-6 transition-all duration-300 group-hover:bg-primary-container group-hover:text-on-primary-container group-hover:scale-110 shadow-sm group-hover:shadow-[0_0_20px_rgba(14,165,233,0.4)] rounded-2xl z-10">
+              <span class="font-bold text-body-md">02</span>
+            </div>
+            <h3 class="font-headline-md text-lg sm:text-headline-md text-on-surface mb-2 font-semibold group-hover:text-primary transition-colors">Entrenamiento</h3>
+            <p class="text-on-surface-variant text-xs sm:text-sm leading-relaxed">Alimentamos las intenciones con tu base de conocimientos y refinamos el tono.</p>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="group flex flex-col items-start cursor-pointer">
+            <div class="w-12 h-12 bg-surface-container-high border border-outline-variant/20 flex items-center justify-center mb-6 transition-all duration-300 group-hover:bg-primary-container group-hover:text-on-primary-container group-hover:scale-110 shadow-sm group-hover:shadow-[0_0_20px_rgba(14,165,233,0.4)] rounded-2xl z-10">
+              <span class="font-bold text-body-md">03</span>
+            </div>
+            <h3 class="font-headline-md text-lg sm:text-headline-md text-on-surface mb-2 font-semibold group-hover:text-primary transition-colors">Integración</h3>
+            <p class="text-on-surface-variant text-xs sm:text-sm leading-relaxed">Conexión fluida con tus herramientas existentes (WhatsApp, Web, CRM).</p>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="group flex flex-col items-start cursor-pointer">
+            <div class="w-12 h-12 bg-surface-container-high border border-outline-variant/20 flex items-center justify-center mb-6 transition-all duration-300 group-hover:bg-primary-container group-hover:text-on-primary-container group-hover:scale-110 shadow-sm group-hover:shadow-[0_0_20px_rgba(14,165,233,0.4)] rounded-2xl z-10">
+              <span class="font-bold text-body-md">04</span>
+            </div>
+            <h3 class="font-headline-md text-lg sm:text-headline-md text-on-surface mb-2 font-semibold group-hover:text-primary transition-colors">Monitoreo</h3>
+            <p class="text-on-surface-variant text-xs sm:text-sm leading-relaxed">Seguimiento en tiempo real y mejora continua basada en datos reales.</p>
+          </div>
+
+          <!-- Línea Conectora -->
+          <div class="hidden md:block absolute top-6 left-12 right-12 h-[1px] bg-outline-variant/20 -z-0"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full py-12 px-4 sm:px-8 md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 max-w-container-max mx-auto bg-surface-container-lowest border-t border-outline-variant/10">
+    <div class="flex flex-col items-center md:items-start gap-3">
+      <div class="flex items-center gap-3">
+        <img alt="Yoltek Logo" class="h-7 sm:h-8 w-auto object-contain" src="assets/yoltek-symbol-transparent.png"/>
+        <span class="font-headline-md text-lg sm:text-xl font-bold text-on-surface font-['Geist']">Yoltek</span>
+      </div>
+      <p class="font-label-md text-xs sm:text-sm text-on-surface-variant">© 2026 Yoltek. Hazlo digital, hazlo simple.</p>
+    </div>
+    
+    <div class="flex gap-4 sm:gap-8 flex-wrap justify-center text-xs sm:text-sm">
+      <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Política de Privacidad</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Términos de Servicio</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Soporte</a>
+    </div>
+  </footer>
+
+  <!-- Widget de Chat Flotante (Integrado con main.js) -->
+  <div class="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 z-[100]">
+    <button class="w-14 h-14 sm:w-16 sm:h-16 bg-primary text-on-primary rounded-full flex items-center justify-center chat-bubble-shadow hover:scale-110 active:scale-95 transition-all shadow-xl" id="chat-toggle" aria-label="Abrir chat">
+      <span class="material-symbols-outlined text-2xl sm:text-3xl">chat</span>
+    </button>
+
+    <div class="absolute bottom-16 sm:bottom-20 right-0 w-[calc(100vw-2rem)] sm:w-[380px] md:w-[400px] glass-card rounded-2xl sm:rounded-[2rem] overflow-hidden flex flex-col hidden transform origin-bottom-right transition-all duration-300 scale-0 opacity-0 shadow-2xl border border-primary/20 max-h-[80vh]" id="chat-window">
+      <div class="bg-primary p-4 sm:p-6 text-on-primary flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/20 flex items-center justify-center backdrop-blur-md">
+            <span class="material-symbols-outlined text-xl sm:text-2xl">smart_toy</span>
+          </div>
+          <div>
+            <p class="font-bold text-sm sm:text-base">Yoltek Assistant</p>
+            <p class="text-[9px] sm:text-[10px] opacity-80 uppercase tracking-widest font-medium">En línea</p>
+          </div>
+        </div>
+        <button class="hover:bg-white/10 rounded-full p-1.5 sm:p-2 transition-colors" id="chat-close" aria-label="Cerrar chat">
+          <span class="material-symbols-outlined text-xl sm:text-2xl">close</span>
+        </button>
+      </div>
+
+      <div class="p-4 sm:p-6 bg-surface-container-lowest/50 space-y-4 h-64 sm:h-80 overflow-y-auto" id="chat-messages">
+        <div class="bg-surface-container p-3 sm:p-4 rounded-2xl rounded-tl-none text-on-surface max-w-[85%] border border-white/5 text-xs sm:text-sm leading-relaxed">
+          ¡Hola! 👋 Soy el asistente digital de Yoltek. ¿Te interesa cotizar un chatbot o tienes alguna duda?
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-6 bg-surface-container border-t border-white/10">
+
+        <!-- Paso 1: Nombre y correo -->
+        <form class="space-y-3" id="chat-step-contact" novalidate>
+          <input
+            class="w-full bg-background border border-white/10 rounded-xl px-4 py-2.5 sm:px-5 sm:py-3 text-xs sm:text-sm text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Tu nombre"
+            type="text"
+            id="chat-name"
+            aria-label="Tu nombre"
+            required
+          />
+          <input
+            class="w-full bg-background border border-white/10 rounded-xl px-4 py-2.5 sm:px-5 sm:py-3 text-xs sm:text-sm text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Tu correo electrónico"
+            type="email"
+            id="chat-email"
+            aria-label="Tu correo electrónico"
+            required
+          />
+          <button
+            class="w-full bg-primary-container text-on-primary-container py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-bold hover:bg-primary hover:text-on-primary transition-colors"
+            type="submit"
+          >
+            Continuar
+          </button>
+        </form>
+
+        <!-- Paso 2: Necesidad del cliente -->
+        <form class="flex gap-2 hidden" id="chat-step-message">
+          <input
+            class="flex-1 bg-background border border-white/10 rounded-xl px-4 py-2.5 sm:px-5 sm:py-3 text-xs sm:text-sm text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Cuéntame qué necesitas..."
+            type="text"
+            id="chat-message-input"
+            aria-label="Descripción de tu necesidad"
+            required
+          />
+          <button
+            class="bg-primary-container text-on-primary-container px-4 sm:px-5 rounded-xl font-bold hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center"
+            type="submit"
+            aria-label="Enviar mensaje"
+          >
+            <span class="material-symbols-outlined text-xl sm:text-2xl">send</span>
+          </button>
+        </form>
+
+        <!-- Paso 3: Nombre de la empresa y envío final -->
+        <form class="space-y-3 hidden" id="chat-step-company" novalidate>
+          <input
+            class="w-full bg-background border border-white/10 rounded-xl px-4 py-2.5 sm:px-5 sm:py-3 text-xs sm:text-sm text-on-surface focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all placeholder:text-on-surface-variant/50"
+            placeholder="Nombre de tu empresa o proyecto"
+            type="text"
+            id="chat-company"
+            aria-label="Nombre de tu empresa"
+            required
+          />
+
+          <p class="text-xs sm:text-sm hidden" id="chat-form-feedback" role="status" aria-live="polite"></p>
+
+          <button
+            class="w-full bg-primary-container text-on-primary-container py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-bold hover:bg-primary hover:text-on-primary transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+            type="submit"
+            id="chat-form-submit"
+          >
+            Enviar solicitud
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Script menú móvil -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+
+        mobileMenu.querySelectorAll("a").forEach(link => {
+          link.addEventListener("click", () => {
+            mobileMenu.classList.add("hidden");
+          });
+        });
+      }
+    });
+  </script>
+
+  <!-- SDK de EmailJS e Integraciones -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/emailjs-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

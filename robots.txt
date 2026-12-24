@@ -1,0 +1,3 @@
+User-agent: * 
+Allow: / 
+Sitemap: https://yoltek.com.mx/sitemap.xml
